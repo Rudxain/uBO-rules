@@ -16,6 +16,9 @@ old.reddit.com##^.listingsignupbar
 ! header
 twitter.com,x.com###layers
 
+! splash-screen, JS hides it
+ifunny.co##^#AppStub
+
 substack.com##^#nojs-banner
 
 wordpress.com##^#marketingbar
