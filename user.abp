@@ -5,3 +5,6 @@ instagram.com##+js(set-session-storage-item, loggedOutCTAIsShown, 1)
 
 reddit.com##^.premium-banner
 old.reddit.com##^.listingsignupbar
+
+! header/footer
+x.com###layers
