@@ -39,7 +39,7 @@ instagram.com##+js(set-session-storage-item, loggedOutCTAIsShown, 1)
 ifunny.co##^#AppStub
 
 fandom.com##^.top-ads-container
-# Apr 2025
+! Apr 2025
 fandom.com##^#global-top-navigation
 fandom.com##^#global-explore-navigation
 fandom.com##^.page__right-rail
