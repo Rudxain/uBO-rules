@@ -42,8 +42,6 @@ no-scripting: behind-the-scene false
 
 #no-scripting: localhost false
 
-no-scripting: copilot.microsoft.com false
-
 no-scripting: support.discord.com true
 
 no-scripting: docs.github.com true
@@ -79,9 +77,6 @@ no-scripting: zulip.consumerrights.wiki false
 # Bard & Keep request it unconditionally
 # https://github.com/easylist/easylist/issues/19842#issuecomment-2301705462
 * maps.googleapis.com * block
-
-* msn.com * block
-* skype.com * block
 
 * twimg.com * block
 
