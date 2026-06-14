@@ -16,23 +16,9 @@ m.youtube.com##+js(trusted-set, document.visibilityState, json:"visible")
 
 ! show content even if noscript
 *$important,domain=devblogs.microsoft.com
-! ~14MB‽ the slop is crazy
 *$important,domain=www.microsoft.com
-www.microsoft.com##^style
-www.microsoft.com##*:remove-attr(style)
-www.microsoft.com##html:style(color-scheme: light dark)
+||www.microsoft.com^$all,important
 devblogs.microsoft.com##html:style(font-family: sans-serif)
-
-! peak enshittification: same promotion, 5 places
-onedrive.live.com##[class*="premiumBtnContainer"]
-onedrive.live.com##[class*="Premium"]
-onedrive.live.com###Premium
-onedrive.live.com##[class*="storageUpsell"]
-onedrive.live.com##[class*="buyStorage"]
-onedrive.live.com##.od-QuotaBannerWrapper
-onedrive.live.com##.od-QuotaBanner-upsell
-outlook.live.com###LeftRail
-outlook.live.com###headerButtonsRegionId
 
 ! "Upgrade now" nav-bar button
 soundcloud.com##.header__upsellWrapper
