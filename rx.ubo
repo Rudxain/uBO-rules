@@ -42,6 +42,8 @@ no-scripting: behind-the-scene false
 
 #no-scripting: localhost false
 
+no-scripting: duckduckgo.com false
+
 no-scripting: support.discord.com true
 
 no-scripting: docs.github.com true
