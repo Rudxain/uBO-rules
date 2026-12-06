@@ -13,6 +13,9 @@ youtube.com##[href="/premium"]
 ! who needs "YT BG Play"?
 m.youtube.com##+js(aeld, visibilitychange, /bgmobile|\{\w\.\w+\(\)\}|\.getVisibilityState\(\)/)
 m.youtube.com##+js(trusted-set, document.visibilityState, json:"visible")
+! problematic sometimes:
+! https://github.com/j127/youtube_shorts_normal_player/blob/36a13a2d7821be8cbac419fe6985766e0274fc94/README.md#when-youtube-wont-allow-the-normal-player
+||youtube.com/shorts/*$uritransform=/shorts\/(.*)/watch\?v=$1/
 
 ! show content even if noscript
 *$important,domain=devblogs.microsoft.com
