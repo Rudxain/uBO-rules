@@ -68,6 +68,8 @@ coolors.co##^#page-loader
 cincinnatus.edu.do##^.preloader
 theisnn.com##^.page-preloader-cover
 
+! https://github.com/iam-py-test/my_filters_001/pull/140
+codeberg.org##body.no-js > div > span > div:has-text("requires JavaScript")
 www.python.org###nojs
 substack.com,www.mindprison.cc,theredline.versionstory.com##^#nojs-banner
 substack.com,www.mindprison.cc,theredline.versionstory.com##.main-menu
